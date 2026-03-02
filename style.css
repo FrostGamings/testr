@@ -1,0 +1,36 @@
+#reveal-toggle {
+  display: none;
+}
+
+.reveal-button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #2f3a44, #1c232a);
+  color: #e6e6e6;
+  border: 1px solid #4c5a66;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.reveal-button:hover {
+  background: linear-gradient(135deg, #3c4b57, #242c33);
+  box-shadow: 0 0 8px rgba(120, 160, 200, 0.4);
+}
+
+.reveal-text {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  background: rgba(20, 25, 30, 0.85);
+  padding: 0 12px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border-left: 3px solid #5c7a92;
+}
+
+#reveal-toggle:checked ~ .reveal-text {
+  max-height: 200px;
+  padding: 12px;
+}
